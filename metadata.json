@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Directions Challenge Game",
+  "description": "An interactive game to help users practice giving directions in English. Users are given a destination on a map and must provide text-based directions to guide a character to the location.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
